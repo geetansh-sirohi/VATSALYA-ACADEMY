@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #F4F6FF;
+  color: #1A1D25;
+  font-family: 'Hanken Grotesk', sans-serif;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Anton', sans-serif;
+  letter-spacing: 0.01em;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F6FF;
+}
+::-webkit-scrollbar-thumb {
+  background: #D2D6E2;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0038FF;
+}
+
+/* Custom selection */
+::selection {
+  background-color: #CCFF00;
+  color: #000000;
+}
+
+/* Add custom glow effects */
+.shadow-glow {
+  box-shadow: 0 0 24px rgba(0, 56, 255, 0.08);
+}
+
+.shadow-glow-hover:hover {
+  box-shadow: 0 0 24px rgba(0, 56, 255, 0.18);
+}
+
+.shadow-glow-lime {
+  box-shadow: 0 0 20px rgba(204, 255, 0, 0.15);
+}
+
+@keyframes moveBackground {
+  from {
+    background-position: 0% 0%;
+  }
+  to {
+    background-position: 0% -1000%;
+  }
+}
